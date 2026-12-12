@@ -1,0 +1,16 @@
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.m4v
+*.wav
+*.mp3
+.env
+.env.*
+*.pem
+*.key
+/01/
+/agent-handoff.txt
+/*.txt
+/*.srt
