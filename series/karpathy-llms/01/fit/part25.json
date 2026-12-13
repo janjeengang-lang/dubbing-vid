@@ -1,0 +1,37 @@
+{
+  "part": "25",
+  "target_seconds": 44.01,
+  "words": 85,
+  "planned_pause_seconds": 1.35,
+  "planned_silence_seconds": 1.5,
+  "blocks": [
+    {
+      "block": 1,
+      "words": 21,
+      "pause_after": 0.45,
+      "silence_after": 0.5,
+      "text": "مثلًا، بنعمل للتوكنز دي Embedding، في حاجة اسمها Distributed Representation. يعني كل توكن ممكن نستخدمه، ليه ڤيكتور بيمثّله جوّه النيورال نتورك."
+    },
+    {
+      "block": 2,
+      "words": 28,
+      "pause_after": 0.45,
+      "silence_after": 0.5,
+      "text": "فالأول بنعمل الـ Embedding، وبعدين القِيَم دي بتمشي في الرسمة بالشكل ده. وكل عملية لوحدها عبارة عن حسابات بسيطة جدًا. عندك Layer Norm، وضرب المصفوفات، و Softmax، وهكذا."
+    },
+    {
+      "block": 3,
+      "words": 27,
+      "pause_after": 0.45,
+      "silence_after": 0.5,
+      "text": "وهنا مثلًا، ده الـ Attention Block بتاع الترانسفورمر. بعد كده المعلومات بتدخل على الـ Multi-Layer Perceptron Block، وهكذا. وكل الأرقام دي نتايج بتطلع في النص وإحنا بنحسب."
+    },
+    {
+      "block": 4,
+      "words": 9,
+      "pause_after": 0.0,
+      "silence_after": 0.0,
+      "text": "ممكن تِتْخَيّلها كده كإنها معدّل نشاط النيورونز الصناعية دي."
+    }
+  ]
+}

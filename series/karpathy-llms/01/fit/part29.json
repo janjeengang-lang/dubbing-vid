@@ -1,0 +1,44 @@
+{
+  "part": "29",
+  "target_seconds": 37.84,
+  "words": 76,
+  "planned_pause_seconds": 1.8,
+  "planned_silence_seconds": 0.0,
+  "blocks": [
+    {
+      "block": 1,
+      "words": 15,
+      "pause_after": 0.45,
+      "silence_after": 0.0,
+      "text": "وده رقمه واحد تلاتة ستة خمسة تسعة. ما طلعش تلاتة تسعة ستة اتنين زي الأول."
+    },
+    {
+      "block": 2,
+      "words": 12,
+      "pause_after": 0.45,
+      "silence_after": 0.0,
+      "text": "التوكن اللي طلع لنا المرّة دي هو article. فبقت viewing single article."
+    },
+    {
+      "block": 3,
+      "words": 11,
+      "pause_after": 0.45,
+      "silence_after": 0.0,
+      "text": "فكده اللي طلع مش بالظبط نفس السيكوينس اللي في داتا الترينينج."
+    },
+    {
+      "block": 4,
+      "words": 14,
+      "pause_after": 0.45,
+      "silence_after": 0.0,
+      "text": "خلّي بالك، السيستمز دي فيها عشوائية. إحنا بنعمل Sampling، بنرمي العملة في كل خطوة."
+    },
+    {
+      "block": 5,
+      "words": 24,
+      "pause_after": 0.0,
+      "silence_after": 0.0,
+      "text": "ساعات بالصدفة نطلّع حتّة من الكلام زي ما هي في الترينينج سِت، وساعات يطلع توكن يخلّي الترتيب ده ما جاش بالحرف في أي دوكيومنت."
+    }
+  ]
+}

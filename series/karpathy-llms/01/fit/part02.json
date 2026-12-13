@@ -1,0 +1,79 @@
+{
+  "part": "02",
+  "target_seconds": 61.17,
+  "words": 110,
+  "planned_pause_seconds": 3.6,
+  "planned_silence_seconds": 0.0,
+  "blocks": [
+    {
+      "block": 1,
+      "words": 4,
+      "pause_after": 0.8,
+      "silence_after": 0.0,
+      "text": "يلا بينا نبني ChatGPT."
+    },
+    {
+      "block": 2,
+      "words": 7,
+      "pause_after": 0.5,
+      "silence_after": 0.0,
+      "text": "عندنا كذا مرحلة، كل واحدة بعد التانية."
+    },
+    {
+      "block": 3,
+      "words": 5,
+      "pause_after": 0.9,
+      "silence_after": 0.0,
+      "text": "أول مرحلة بِنسَمّيها الـ Pre-training."
+    },
+    {
+      "block": 4,
+      "words": 6,
+      "pause_after": 0.6,
+      "silence_after": 0.0,
+      "text": "أول خطوة، نُنَزّل الإنترنت ونعالج الداتا."
+    },
+    {
+      "block": 5,
+      "words": 9,
+      "pause_after": 0.4,
+      "silence_after": 0.0,
+      "text": "عشان تِتْخَيّل، بص على اللينك اللي على الشاشة ده."
+    },
+    {
+      "block": 6,
+      "words": 14,
+      "pause_after": 0.4,
+      "silence_after": 0.0,
+      "text": "فيه شركة اسمها Hugging Face، جمّعت الداتا دي ونقّتها، وطلّعت داتا سِت اسمها FineWeb."
+    },
+    {
+      "block": 7,
+      "words": 12,
+      "pause_after": 0.0,
+      "silence_after": 0.0,
+      "text": "وفي البوست ده بيشرحوا بالتفصيل إزاي عملوا الـ FineWeb دي، خطوة خطوة."
+    },
+    {
+      "block": 8,
+      "words": 13,
+      "pause_after": 0.0,
+      "silence_after": 0.0,
+      "text": "وكل الشركات الكبيرة في المجال، زي OpenAI وAnthropic وجوجل، عندها حاجة شبهها جوّاها."
+    },
+    {
+      "block": 9,
+      "words": 21,
+      "pause_after": 0.0,
+      "silence_after": 0.0,
+      "text": "طب هدفنا إيه هنا؟ نجمّع نصوص كتير أوي من الإنترنت، من مصادر متاحة لأي حد. عايزين عدد ضخم، والجودة عالية جدًا."
+    },
+    {
+      "block": 10,
+      "words": 19,
+      "pause_after": 0.0,
+      "silence_after": 0.0,
+      "text": "وعايزين كمان تنوّع كبير ما بينها، عشان الموديل يعرف عن مجالات كتير. يبقى تنوّع، وجودة عالية، وعدد ضخم أوي."
+    }
+  ]
+}

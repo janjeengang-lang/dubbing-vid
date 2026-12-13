@@ -1,0 +1,51 @@
+{
+  "part": "18",
+  "target_seconds": 53.87,
+  "words": 110,
+  "planned_pause_seconds": 2.2,
+  "planned_silence_seconds": 0,
+  "blocks": [
+    {
+      "block": 1,
+      "words": 23,
+      "pause_after": 0.4,
+      "silence_after": 0,
+      "text": "والـ Output توقّع للتوكن اللي جاي. إزاي؟ عندنا مية ألف وميتين سبعة وسبعين توكن في الـ Vocabulary، فالنتورك هتطلّع نفس العدد من الأرقام."
+    },
+    {
+      "block": 2,
+      "words": 15,
+      "pause_after": 0.5,
+      "silence_after": 0,
+      "text": "كل رقم بيقولّك احتمال إن التوكن ده هو اللي ييجي بعده. يعني بتخمّن اللي جاي."
+    },
+    {
+      "block": 3,
+      "words": 26,
+      "pause_after": 0.5,
+      "silence_after": 0,
+      "text": "في الأول بنعمل للنيورال نتورك Random Initialization. وهنفهم ده كمان شوية. بس الداتا في الأول عشوائية، فطبيعي إن الاحتمالات في بداية الترينينج تبقى عشوائية هي كمان."
+    },
+    {
+      "block": 4,
+      "words": 12,
+      "pause_after": 0.4,
+      "silence_after": 0,
+      "text": "أنا موريك تلات أمثلة بس، بس افتكر إن هنا مية ألف رقم."
+    },
+    {
+      "block": 5,
+      "words": 14,
+      "pause_after": 0.4,
+      "silence_after": 0,
+      "text": "التوكن ده مثلًا، سبيس و Direction، النيورال نتورك بتقول احتمال ييجي أربعة في المية."
+    },
+    {
+      "block": 6,
+      "words": 20,
+      "pause_after": 0.0,
+      "silence_after": 0,
+      "text": "وتوكن واحد واحد سبعة تسعة تسعة، اتنين في المية. وهنا تلاتة تسعة ستة اتنين، اللي هو post، تلاتة في المية."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "part": "01",
+  "target_seconds": 59.37,
+  "words": 122,
+  "planned_pause_seconds": 3.6,
+  "planned_silence_seconds": 0.0,
+  "blocks": [
+    {
+      "block": 1,
+      "words": 2,
+      "pause_after": 0.8,
+      "silence_after": 0.0,
+      "text": "أهلاً بيكم."
+    },
+    {
+      "block": 2,
+      "words": 21,
+      "pause_after": 0.9,
+      "silence_after": 0.0,
+      "text": "بقالي فترة عايز أعمل الفيديو ده. دي مقدمة لأي حد، حتى لو مش متخصص، عن الـ Large Language Models، زي ChatGPT."
+    },
+    {
+      "block": 3,
+      "words": 24,
+      "pause_after": 0.4,
+      "silence_after": 0.0,
+      "text": "واللي نفسي تطلع بيه، إن يبقى عندك كذا طريقة تفكّر بيها في الأداة دي، وتفهم هي إيه. في حاجات بتعملها تخلّيك تقول ده سحر!"
+    },
+    {
+      "block": 4,
+      "words": 11,
+      "pause_after": 0.4,
+      "silence_after": 0.0,
+      "text": "في حاجات شاطرة فيها جدًا، وحاجات لأ. وحاجات كتير خد بالك."
+    },
+    {
+      "block": 5,
+      "words": 11,
+      "pause_after": 0.3,
+      "silence_after": 0.0,
+      "text": "طب إيه اللي ورا المربّع ده؟ تكتب أي حاجة وتدوس Enter."
+    },
+    {
+      "block": 6,
+      "words": 14,
+      "pause_after": 0.4,
+      "silence_after": 0.0,
+      "text": "طب المفروض تكتب فيه إيه؟ والردّ ده بييجي منين؟ ده بيشتغل إزاي؟ وبتكلّم مين؟"
+    },
+    {
+      "block": 7,
+      "words": 14,
+      "pause_after": 0.4,
+      "silence_after": 0.0,
+      "text": "ده كله هنفهمه في الفيديو ده. هنمشي على الـ Pipeline كلها، من أولها لآخرها،"
+    },
+    {
+      "block": 8,
+      "words": 25,
+      "pause_after": 0.0,
+      "silence_after": 0.0,
+      "text": "ونشوف بيتبني إزاي، بطريقة أي حد يتابع. فتعالى نشوف إزاي نبني حاجة زي ChatGPT. وهنتكلم كمان عن تأثيرها علينا، على طريقة تفكيرنا، أو على نفسيتنا."
+    }
+  ]
+}

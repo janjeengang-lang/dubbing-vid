@@ -1,0 +1,37 @@
+{
+  "part": "13",
+  "target_seconds": 49.77,
+  "words": 90,
+  "planned_pause_seconds": 1.1,
+  "planned_silence_seconds": 5.4,
+  "blocks": [
+    {
+      "block": 1,
+      "words": 16,
+      "pause_after": 0.4,
+      "silence_after": 1.0,
+      "text": "تعالى بقى نشوف GPT-4 بيعمل التوكنيزيشن إزاي. بيحوّل التكست لتوكنز، والتوكنز لتكست تاني. ده شكله إيه؟"
+    },
+    {
+      "block": 2,
+      "words": 25,
+      "pause_after": 0.4,
+      "silence_after": 1.2,
+      "text": "فيه سايت بحب أستخدمه عشان أجرّب التوكنز دي، اسمه Tiktokenizer. هنيجي هنا في الدروب داون، ونختار سي إل مية كيه بيس. ده توكنايزر GPT-4 الأساسي."
+    },
+    {
+      "block": 3,
+      "words": 15,
+      "pause_after": 0.3,
+      "silence_after": 1.5,
+      "text": "وهنا على الشمال بتكتب أي تكست، وهو بيورّيك اتقسّم لتوكنز إزاي. مثلًا، hello… سبيس… world."
+    },
+    {
+      "block": 4,
+      "words": 34,
+      "pause_after": 0.0,
+      "silence_after": 1.7,
+      "text": "كده hello world طلعوا اتنين توكن بالظبط. أول توكن، hello، والـ ID بتاعه خمستاشر ألف تلتمية تسعة وتلاتين. وتاني توكن، سبيس و world مع بعض، ورقمه واحد تسعة واحد سبعة. يبقى hello، سبيس، world."
+    }
+  ]
+}
